@@ -4,6 +4,7 @@
   "description": "Common sorting algorithms implemented in JavaScript (ES Modules)",
   "type": "module",
   "scripts": {
+    "test": "node --test",
     "example:bubble": "node bubbleSort.js",
     "example:selection": "node selectionSort.js",
     "example:insertion": "node insertionSort.js",
