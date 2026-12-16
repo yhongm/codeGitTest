@@ -51,3 +51,6 @@ for (const [name, sort] of algorithms) {
 test('countingSort rejects non-integer values', () => {
   assert.throws(() => countingSort([1, 2.5, 3]), TypeError);
 });
+
+
+//*****//
