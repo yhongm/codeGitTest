@@ -1,0 +1,16 @@
+{
+  "name": "js-sorting-algorithms",
+  "version": "1.0.0",
+  "description": "Common sorting algorithms implemented in JavaScript (ES Modules)",
+  "type": "module",
+  "scripts": {
+    "example:bubble": "node bubbleSort.js",
+    "example:selection": "node selectionSort.js",
+    "example:insertion": "node insertionSort.js",
+    "example:shell": "node shellSort.js",
+    "example:merge": "node mergeSort.js",
+    "example:quick": "node quickSort.js",
+    "example:heap": "node heapSort.js",
+    "example:counting": "node countingSort.js"
+  }
+}
