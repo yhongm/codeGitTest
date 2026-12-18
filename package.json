@@ -6,12 +6,14 @@
   "scripts": {
     "test": "node --test",
     "example:bubble": "node bubbleSort.js",
+    "example:bubble-trace": "node bubbleSort-trace.js",
     "example:selection": "node selectionSort.js",
     "example:insertion": "node insertionSort.js",
     "example:shell": "node shellSort.js",
     "example:merge": "node mergeSort.js",
     "example:quick": "node quickSort.js",
     "example:heap": "node heapSort.js",
-    "example:counting": "node countingSort.js"
+    "example:counting": "node countingSort.js",
+    "example:fibonacci": "node 5555.js"
   }
 }

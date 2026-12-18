@@ -6,6 +6,8 @@
 
 源码：[`bubbleSort.js`](./bubbleSort.js)
 
+> 冒泡排序的详细流程说明（含分层结构图、源码对照、执行过程示例、边界行为、常见疑问、伪代码节点映射与自查清单）见[冒泡排序流程图](./bubbleSort-flowchart.md)；若想逐次观察每一次「比较 / 交换」，可运行配套追踪器 [`bubbleSort-trace.js`](./bubbleSort-trace.js)（`node bubbleSort-trace.js 5,4,3,2,1`，输出与流程图节点逐条对应）。
+
 ```mermaid
 flowchart TD
     A([开始]) --> B{"arr 是数组？"}
@@ -20,7 +22,8 @@ flowchart TD
     G --> H["j = 0"]
     H --> I{"j < n - 1 - i？"}
     I -- 否 --> J{"本轮发生交换？"}
-    J -- 否 --> R
+    J -- 否 --> BRK["break 提前结束"]
+    BRK --> R
     J -- 是 --> K["i = i + 1"]
     K --> F
     I -- 是 --> L{"result[j] > result[j + 1]？"}

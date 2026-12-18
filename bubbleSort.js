@@ -16,6 +16,10 @@ import { pathToFileURL } from 'node:url';
  *
  * @param {number[]} arr 待排序的数字数组
  * @returns {number[]} 升序排列的新数组（不修改原数组）
+ * @throws {TypeError} 入参不是数组
+ *
+ * 流程图与逐轮执行说明见文档：bubbleSort-flowchart.md
+ * 逐轮比较/交换过程可用追踪器观察：node bubbleSort-trace.js
  */
 export function bubbleSort(arr) {
   if (!Array.isArray(arr)) {
