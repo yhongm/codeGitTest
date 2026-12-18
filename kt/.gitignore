@@ -1,0 +1,9 @@
+# Gradle / 构建产物
+build/
+.gradle/
+out/
+
+# IDE
+.idea/
+*.iml
+.vscode/
